@@ -172,9 +172,9 @@ Pengujian dilakukan dengan langkah berikut:
 
 ### Halaman Pengiriman Notifikasi Backend
 
-![Halaman pengiriman notifikasi backend Python](assets/admin notif.png)
+![Halaman pengiriman notifikasi backend Python](assets/admin_notif.png)
 
 ### Halaman Detail Notifikasi
 
-![Halaman pengiriman notifikasi backend Python](assets/detail notif.png)
+![Halaman pengiriman notifikasi backend Python](assets/detail_notif.png)
 
